@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Conversor de Monedas</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <h1>Conversor de Monedas</h1>
+
+    <div class="contenedor">
+      <input type="number" id="cantidad" placeholder="Cantidad" />
+
+      <select id="monedaOrigen">
+        <option value="USD">Dólar (USD)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="ARS">Peso Argentino (ARS)</option>
+        <option value="MXN">Peso Mexicano (MXN)</option>
+      </select>
+
+      <span>➡</span>
+
+      <select id="monedaDestino">
+        <option value="ARS">Peso Argentino (ARS)</option>
+        <option value="USD">Dólar (USD)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="MXN">Peso Mexicano (MXN)</option>
+      </select>
+
+      <button onclick="convertir()">Convertir</button>
+    </div>
+
+    <h2 id="resultado">Resultado:</h2>
+  </body>
+</html>
